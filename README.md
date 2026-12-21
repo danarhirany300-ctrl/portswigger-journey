@@ -16,6 +16,7 @@ My hands-on notes and labs from the PortSwigger Web Security Academy.
 | 09 | CSRF | ✅ Completed |
 | 10 | JWT  | ✅ Completed |
 | 11 | Server-Side Template Injection (SSTI) | ✅ Completed |
+| 12 | OS Command Injection | ✅ Completed |
 ## Tools Used
 - Burp Suite Community Edition
 - Firefox
