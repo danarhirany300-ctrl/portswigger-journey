@@ -6,7 +6,6 @@ My hands-on notes and labs from the PortSwigger Web Security Academy.
 
 | # | Topic | Status |
 |---|-------|--------|
-| 01 | SQL Injection | ✅ Completed |
 | 02 | XSS | ✅ Completed |
 | 03 | Access Control | ✅ Completed |
 | 04 | Authentication | ✅ Completed |
